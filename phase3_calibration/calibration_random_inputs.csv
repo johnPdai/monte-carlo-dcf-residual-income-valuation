@@ -1,0 +1,7 @@
+input,mu,sigma,low,high,rationale
+g_0,0.1,0.05,0.0,0.25,Recent 3y avg ~6.3%; allow 0-25% to span recession-to-growth scenarios
+g_inf,0.03,0.005,0.015,0.045,Long-run nominal GDP ~3%; capped at current 10Y rate 0.0456
+m_inf,0.1,0.03,0.05,0.18,TSLA peak 17% (2022); auto mature ~8%; blended mid-range = 10%
+wacc,0.1523,0.015,0.08,0.18,"CAPM r_e=0.1534 (beta=1.96, ERP=0.055); w_e=0.991, w_d=0.009"
+r,0.1534,0.015,0.08,0.2,Pure cost of equity for RI; same CAPM as WACC equity leg
+sales_to_capital,2.251,0.42,1.0,3.511,Trailing 6y mean (2.251) and std (0.42)

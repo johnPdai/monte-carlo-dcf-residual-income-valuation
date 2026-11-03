@@ -1,0 +1,8 @@
+All 7 verification tests passed:
+  1. Mean-reverting growth path endpoints
+  2. DCF hand-calculated reference case
+  3. RI hand-calculated reference case
+  4. Deterministic baseline reconciles with MC mean (<10% DCF, <15% RI)
+  5. DCF monotonically decreases in WACC
+  6. All Monte Carlo draws respect truncation bounds
+  7. RI is negative when ROE < cost of equity

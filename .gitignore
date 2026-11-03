@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Licensed WRDS data (Compustat, CRSP): not redistributable, see README
+ec7luggqgw42bt9u.csv
+crsp_a_stock.rtf
+phase1_data/raw/compustat_tsla.csv
+phase1_data/raw/crsp_tsla.csv
+phase1_data/raw/crsp_tsla.rtf
+phase2_historical/tables/historical_metrics_full.csv
+
+# Kept local: contents can't be checked for personal information
+project 2 spec.pages

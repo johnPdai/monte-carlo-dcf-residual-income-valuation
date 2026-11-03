@@ -1,0 +1,78 @@
+{
+  "random_inputs": {
+    "g_0": {
+      "mu": 0.1,
+      "sigma": 0.05,
+      "low": 0.0,
+      "high": 0.25,
+      "rationale": "Recent 3y avg ~6.3%; allow 0-25% to span recession-to-growth scenarios"
+    },
+    "g_inf": {
+      "mu": 0.03,
+      "sigma": 0.005,
+      "low": 0.015,
+      "high": 0.045,
+      "rationale": "Long-run nominal GDP ~3%; capped at current 10Y rate 0.0456"
+    },
+    "m_inf": {
+      "mu": 0.1,
+      "sigma": 0.03,
+      "low": 0.05,
+      "high": 0.18,
+      "rationale": "TSLA peak 17% (2022); auto mature ~8%; blended mid-range = 10%"
+    },
+    "wacc": {
+      "mu": 0.1523,
+      "sigma": 0.015,
+      "low": 0.08,
+      "high": 0.18,
+      "rationale": "CAPM r_e=0.1534 (beta=1.96, ERP=0.055); w_e=0.991, w_d=0.009"
+    },
+    "r": {
+      "mu": 0.1534,
+      "sigma": 0.015,
+      "low": 0.08,
+      "high": 0.2,
+      "rationale": "Pure cost of equity for RI; same CAPM as WACC equity leg"
+    },
+    "sales_to_capital": {
+      "mu": 2.251,
+      "sigma": 0.42,
+      "low": 1.0,
+      "high": 3.511,
+      "rationale": "Trailing 6y mean (2.251) and std (0.42)"
+    }
+  },
+  "deterministic_inputs": {
+    "k_growth": 0.5,
+    "h_margin": 0.5,
+    "m_0": 0.05113522519957396,
+    "i_d": 0.023,
+    "tau": 0.25,
+    "payout": 0.0
+  },
+  "base_inputs": {
+    "year": 2025,
+    "revenue_0": 94827.0,
+    "ebit_0": 4849.0,
+    "ni_0": 3794.0,
+    "debt_0": 14719.0,
+    "cash_0": 44448.0,
+    "bv_equity_0": 82137.0,
+    "shares_compustat": 3751.0,
+    "shares_crsp_m": 3325.819,
+    "current_price": 449.72,
+    "rf_latest": 0.045599999999999995,
+    "rf_5yr_avg": 0.03576206349206349,
+    "xint_0": 338.0
+  },
+  "auxiliary": {
+    "beta_60m": 1.96,
+    "erp": 0.055,
+    "rf_latest": 0.045599999999999995,
+    "market_cap_m": 1686899.7200000002,
+    "w_e": 0.9913500011330387,
+    "w_d": 0.008649998866961219,
+    "r_e_capm": 0.15339999999999998
+  }
+}
